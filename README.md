@@ -13,11 +13,9 @@
 
 ## 🚀 About Me
 
-Founding AI/ML Engineer at **[Ksham](https://ksham.in)**, building computer vision systems. Previously AI Engineer Intern at Rootz Tech Solutions and intern at ISRO (URSC).
+I work on computer vision, perception and robot learning. Right now I'm the founding AI/ML engineer at **[Ksham](https://ksham.in)**, after stints at Rootz Tech Solutions and ISRO.
 
-AIR 3 at the e-Yantra Robotics Competition, IIT Bombay, and 10+ national and state-level competition wins. I work across AI, computer vision, perception and robotics, mostly with Python, PyTorch, OpenCV and ROS2.
-
-Open to computer vision and perception roles.
+e-Yantra AIR 3 (IIT Bombay), 10+ hackathon wins, and open to computer vision and perception roles.
 
 ---
 
@@ -39,6 +37,9 @@ Open to computer vision and perception roles.
 <img src="https://img.shields.io/badge/Open3D-2C3E50?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white"/>
 <img src="https://img.shields.io/badge/Gazebo-F58113?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Newton-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+<img src="https://img.shields.io/badge/CoppeliaSim-C1272D?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/SLAM-4B3B8F?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/RViz2-3C4E6E?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/MuJoCo-0B5394?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/LeRobot-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
