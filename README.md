@@ -13,9 +13,9 @@
 
 ## 🚀 About Me
 
-I work on computer vision, perception and robot learning. Right now I'm the founding AI/ML engineer at **[Ksham](https://ksham.in)**, after stints at Rootz Tech Solutions and ISRO.
+I work on computer vision, perception and robot learning, and I'm open to roles in these areas.
 
-e-Yantra AIR 3 (IIT Bombay), 10+ hackathon wins, and open to computer vision and perception roles.
+e-Yantra AIR 3 (IIT Bombay) and 10+ hackathon wins.
 
 ---
 
